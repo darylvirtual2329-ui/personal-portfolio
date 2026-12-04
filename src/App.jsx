@@ -197,8 +197,57 @@ import {
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           </div>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 </section>
 
+<section id="tools" className="section">
+  <p className="section-label">03 / MY TOOLKIT</p>
+
+    <h2>Tools I <span>work with.</span></h2>
+
+      <div className="skills-grid">
+          {[
+                {
+                        title: "Website Development",
+                                tools: ["Google Apps Script", "Google Sheets", "VS Code", "GitHub Codespaces", "Vercel"]
+                                      },
+                                            {
+                                                    title: "Video Editing",
+                                                            tools: ["CapCut", "Adobe After Effects"]
+                                                                  },
+                                                                        {
+                                                                                title: "Graphic Design",
+                                                                                        tools: ["Canva"]
+                                                                                              },
+                                                                                                    {
+                                                                                                            title: "Photo Editing",
+                                                                                                                    tools: ["Adobe Photoshop", "PicsArt"]
+                                                                                                                          },
+                                                                                                                                {
+                                                                                                                                        title: "AI Tools",
+                                                                                                                                                tools: ["ChatGPT", "Claude", "Google Gemini"]
+                                                                                                                                                      },
+                                                                                                                                                            {
+                                                                                                                                                                    title: "Productivity & Business",
+                                                                                                                                                                            tools: ["Google Calendar", "Meta Business Suite", "Peddler POS"]
+                                                                                                                                                                                  }
+                                                                                                                                                                                      ].map((group, index) => (
+                                                                                                                                                                                            <motion.article
+                                                                                                                                                                                                    className="skill-card"
+                                                                                                                                                                                                            key={group.title}
+                                                                                                                                                                                                                    initial={{ opacity: 0, y: 25 }}
+                                                                                                                                                                                                                            whileInView={{ opacity: 1, y: 0 }}
+                                                                                                                                                                                                                                    viewport={{ once: true }}
+                                                                                                                                                                                                                                            transition={{ delay: index * 0.1 }}
+                                                                                                                                                                                                                                                  >
+                                                                                                                                                                                                                                                          <h3>{group.title}</h3>
+                                                                                                                                                                                                                                                                  <p>{group.tools.join(" · ")}</p>
+                                                                                                                                                                                                                                                                        </motion.article>
+                                                                                                                                                                                                                                                                            ))}
+                                                                                                                                                                                                                                                                              </div>
+                                                                                                                                                                                                                                                                              </section>
+
+
+
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       <section id="projects" className="section projects-section">
-  <p className="section-label">03 / SELECTED WORK</p>
+  <p className="section-label">04 / SELECTED WORK</p>
 
   <h2>
     Projects I've <span>built.</span>
@@ -313,7 +362,7 @@ import {
                                                                                                                                     )}
 </section>
 <section id="creative-work" className="section creative-section">
-    <p className="section-label">04 / CREATIVE WORK</p>
+    <p className="section-label">05 / CREATIVE WORK</p>
 
       <h2>
           Design that builds <span>brands.</span>
@@ -350,7 +399,7 @@ import {
                                                                                                             </section>
 
 <section id="contact" className="section contact-section">
-  <p className="section-label">05 / GET IN TOUCH</p>
+  <p className="section-label">06 / GET IN TOUCH</p>
 
   <h2>
     Let's create something <span>great.</span>
